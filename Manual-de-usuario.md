@@ -1,5 +1,7 @@
 # Manual de usuario
 
+Si prefiere verlo con capturas, empiece por la [Guía visual](Guía-visual).
+
 1. [Instalación](Instalación)
 2. [Conexión y drivers](Conexión-y-drivers)
 3. [Grabar, leer y borrar](Grabar-leer-y-borrar)

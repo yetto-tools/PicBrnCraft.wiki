@@ -1,5 +1,6 @@
 **[Inicio](Home)**
 
+- [Guía visual](Guía-visual)
 **[Manual de usuario](Manual-de-usuario)**
 - [Instalación](Instalación)
 - [Conexión y drivers](Conexión-y-drivers)
